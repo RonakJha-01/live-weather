@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Live Weather</title>
+  <link rel="stylesheet" href="weather.css" />
+</head>
+<body>
+  <div class="card">
+    <div class="search">
+      <input type="text" id="cityInput" name="city" placeholder="Enter Your City" spellcheck="false">
+      <button id="searchBtn" name="search">
+        <img src="search-icon.jpg" alt="Search">
+      </button>
+    </div>
+
+    <div class="weather">
+      <!-- give the img an id (optional) and keep class too -->
+      <img id="weatherIcon" class="weathericon" src="weather-icon.png" alt="Weather icon">
+      <h1 class="temp">Search Above</h1>
+      <h2 class="city">your City</h2>
+
+      <div class="details">
+        <div class="coln">
+          <img src="humidity-icon.png" alt="Humidity icon">
+          <div>
+            <p class="Humidity">%</p>
+            <p>Humidity</p>
+          </div>
+        </div>
+        <div class="coln">
+          <img src="wind-icon.png" alt="Wind icon">
+          <div>
+            <p class="Wind-Speed">km/h</p>
+            <p>Wind Speed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="weather.js"></script>
+</body>
+</html>
