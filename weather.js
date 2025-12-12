@@ -34,7 +34,7 @@ async function checkWeather(city) {
     const main = (data.weather[0].main || "").toLowerCase();
 
     if (main.includes("cloud")) {
-      weatherIcon.src = "cloudy-icon.jpg";
+      weatherIcon.src = "cloudy-icon.png";
       weatherIcon.alt = "Cloudy";
     } else if (main.includes("clear")) {
       weatherIcon.src = "sunny-icon.png";
